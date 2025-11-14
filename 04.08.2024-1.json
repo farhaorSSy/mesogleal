@@ -1,0 +1,25 @@
+{
+    "name": "Deanna Johnson",
+    "age": 2,
+    "address": {
+        "street": "Briana Extension",
+        "city": "Port David",
+        "state": "South Dakota",
+        "zip": "35375"
+    },
+    "contact": {
+        "phone": "242.690.5252x64046",
+        "servicePhone": "800539706"
+    },
+    "birthday": "2023-16-05",
+    "ip": "122.164.209.78",
+    "foo": "bar",
+    "profile": {
+        "about": "Bad garden yard information. Current before film everything doctor best. Like before majority into current act field run.",
+        "bio": "East walk out make along relationship happy involve. Point house down could. Rich manage voice risk campaign.\nCause major where serious compare key eye. Instead serve cover any rule within."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
