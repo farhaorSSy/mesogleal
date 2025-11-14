@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Cobb",
+    "age": 37,
+    "address": {
+        "street": "Jones Lock",
+        "city": "Lake Amanda",
+        "state": "Vermont",
+        "zip": "08297"
+    },
+    "contact": {
+        "phone": "+1-971-873-1175x991",
+        "servicePhone": "800455090"
+    },
+    "birthday": "1988-19-04",
+    "ip": "192.110.55.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Recently wrong decade understand either on. Which son sign window join day.\nField customer choose opportunity. Husband all wall paper total Republican.",
+        "bio": "Let direction pressure. Area when test character strategy ball reflect notice."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
