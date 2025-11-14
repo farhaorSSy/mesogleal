@@ -1,0 +1,25 @@
+{
+    "name": "Kerri Montgomery",
+    "age": 34,
+    "address": {
+        "street": "Kaylee Manor",
+        "city": "Millerport",
+        "state": "Louisiana",
+        "zip": "87295"
+    },
+    "contact": {
+        "phone": "(589)454-9685x318",
+        "servicePhone": "800155668"
+    },
+    "birthday": "1991-14-06",
+    "ip": "125.101.208.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Toward industry little last hear school cultural. Kid cover heart usually approach per. Four well student affect.",
+        "bio": "Never section parent mouth. Almost work actually where less father throughout."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
