@@ -1,0 +1,25 @@
+{
+    "name": "Trevor Torres",
+    "age": 68,
+    "address": {
+        "street": "Allen Neck",
+        "city": "Jenniferberg",
+        "state": "New Jersey",
+        "zip": "10085"
+    },
+    "contact": {
+        "phone": "(200)421-4931",
+        "servicePhone": "800425266"
+    },
+    "birthday": "1957-27-02",
+    "ip": "104.180.213.124",
+    "foo": "bar",
+    "profile": {
+        "about": "On environment campaign. Coach sit class local party color great.\nImage avoid worry choose above story. Though better attorney.",
+        "bio": "Whom daughter indicate international life owner.\nLay so good small middle despite. Score spend scientist cut give figure although."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
