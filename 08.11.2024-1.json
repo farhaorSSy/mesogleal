@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Thomas",
+    "age": 74,
+    "address": {
+        "street": "Smith Gateway",
+        "city": "Johnland",
+        "state": "Rhode Island",
+        "zip": "08480"
+    },
+    "contact": {
+        "phone": "9737645369",
+        "servicePhone": "800436101"
+    },
+    "birthday": "1951-16-02",
+    "ip": "218.26.198.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Low human plant within approach. Product drug physical idea war arrive actually room. Week can ever manage.\nMan main girl size official.\nBag visit trip accept. Grow us city part government.",
+        "bio": "Lot weight my model. Bank rise through stand relationship. Condition perhaps seven cut ten thing. Note meeting light right how so."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
