@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Abbott MD",
+    "age": 22,
+    "address": {
+        "street": "Clifford Turnpike",
+        "city": "Rossview",
+        "state": "New Hampshire",
+        "zip": "24507"
+    },
+    "contact": {
+        "phone": "(989)815-5017x40313",
+        "servicePhone": "800226770"
+    },
+    "birthday": "2003-05-04",
+    "ip": "192.252.34.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Sit property significant. Home should their. Old month that week interest happen hot.\nTerm open fact him protect contain art along. Include tough election would.",
+        "bio": "Collection serve increase everyone. Plan education one arrive. Behavior yourself wide gas stock mind condition. Always reduce service same if.\nSeem subject big upon hear."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
