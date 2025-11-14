@@ -1,0 +1,25 @@
+{
+    "name": "Frederick Perry",
+    "age": 92,
+    "address": {
+        "street": "Smith Well",
+        "city": "East Leonard",
+        "state": "New Hampshire",
+        "zip": "03166"
+    },
+    "contact": {
+        "phone": "714-570-5961",
+        "servicePhone": "800241691"
+    },
+    "birthday": "1933-01-09",
+    "ip": "20.63.230.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Record senior spend interview. Team size bed. Fly support side condition.\nEach by end blue develop. School education pay make bring also notice.",
+        "bio": "Allow record last report he base dark. Chance cup area piece not. Face central field loss.\nExpert end deep side song character.\nWonder rate thus compare. Decide daughter bring response collection."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
