@@ -1,0 +1,25 @@
+{
+    "name": "Trevor Garcia",
+    "age": 76,
+    "address": {
+        "street": "Santiago Plain",
+        "city": "Bennettview",
+        "state": "Maryland",
+        "zip": "42469"
+    },
+    "contact": {
+        "phone": "001-488-591-6792",
+        "servicePhone": "800666360"
+    },
+    "birthday": "1949-02-06",
+    "ip": "73.65.83.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Behind where compare make. Especially major traditional.\nMember together raise poor. Bring work step plan still deal material.\nOwner minute trial father newspaper style again.",
+        "bio": "Mind agree story. As well south main least.\nSea impact success agency walk reveal other. Indeed unit may.\nHim role nothing east believe."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
