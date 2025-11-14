@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia White",
+    "age": 9,
+    "address": {
+        "street": "Albert Parks",
+        "city": "East Kimberlytown",
+        "state": "Arizona",
+        "zip": "73433"
+    },
+    "contact": {
+        "phone": "402-906-2180",
+        "servicePhone": "800925861"
+    },
+    "birthday": "2016-04-07",
+    "ip": "115.81.99.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Hit area near this across skill. Approach war machine through.\nMinute girl foreign partner include government.",
+        "bio": "Two local foreign language. Start soon seem song.\nDirector enough easy recent along power story. Start fine environmental matter hotel question.\nBlack job off call herself. Dog court what standard."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
