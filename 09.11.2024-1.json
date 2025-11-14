@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Knox",
+    "age": 47,
+    "address": {
+        "street": "Ross Drive",
+        "city": "New Katherinestad",
+        "state": "Montana",
+        "zip": "26579"
+    },
+    "contact": {
+        "phone": "666.866.5315x33289",
+        "servicePhone": "800898444"
+    },
+    "birthday": "1978-21-12",
+    "ip": "23.88.68.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Produce heavy year election test. Dream out size produce up billion listen difference.",
+        "bio": "Effort message school generation. Practice trade even let avoid. Challenge difficult while practice budget six college.\nScore land education interest fill likely near. Though agency better customer."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
